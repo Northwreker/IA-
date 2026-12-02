@@ -1,0 +1,350 @@
+==============================================================
+Guild: Card Care Academy
+Channel: Pokémon Card Restoration 🔨 / the-lab🧪 / water + air
+==============================================================
+
+[29/10/2025 01:50] alex_bear_
+Hi everyone! I conducted a simple but important test on humidity + drying
+Goal: see how much moisture gets into a card with commonly used methods - how long does it take to really get out? What drying method is best?
+
+Premise: issues with card repairs becoming undone? Creases popping back out, bends reappearing etc.? might be from too much moisture or not drying correctly 
+
+Humidity 💧 Summary: humidor is safest option. It seems to max out at .1g of moisture added to the card.
+The hydro pump tho…😔 almost .3g added in an extreme case. Looking at .2-.25g for standard methods. What’s the risk??? When the core of the card becomes that wet, it needs even drying. “n” shape is much more likely. And may take 3+ days just to get weight back to normal. If not dealt with, this can act like an internal moisture bomb in your card that could undo your work days/even weeks later
+
+Drying 📜 🗜️Summary:
+just parchment works well but need to change it every 6-8 hours (more so in the beginning). Also recommend blotting paper underneath parchment for really wet cards. 
+Had more success with the card laying flat in the end by using heavy clamps vs small
+Card sleeves were not used during this process 
+
+The following below is data from the tests. It’s not perfect and I didn’t get every time frame but the rough idea / trend should be clear
+
+{Reactions}
+🔥 (4) 73700ditto
+
+[29/10/2025 01:50] alex_bear_
+Palkia    HUMIDOR 80-85%
+Starting Weight ⚖️1.86 🟢 
+2 hours: 1.88
+4 hours: 1.88
+6 hours: 1.89
+1 DAY🕰️ 1.94
+30 hours: 1.95
+48 hours: 1.96 MAX 🔴 
+***DRYING 📜 🗜️ 
+-parchment only + big clamps 
+6 hours: 1.93
+24 hours: 1.88
+48 hours: 1.88 (unneeded day)
+3 days (air dry): 1.87 🏁 
+
+
+Voltorb    HUMIDOR 80-85%
+Starting Weight ⚖️2.07 🟢
+2 hours: 2.09
+4 hours: 2.08
+6 hours: 2.10
+1 DAY🕰️ 2.15
+30 hours: 2.17
+48 hours: 2.18 MAX 🔴
+***DRYING 📑 🗜️ 
+-parchment only + big clamps 
+6 hours: 2.17
+24 hours: 2.10
+48 hours: 2.10 (unneeded day) 
+3 days (air dry): 2.07 🏁
+
+
+💧 💧 
+Sneasal    HYDROPUMP 6 sprays each side 
+Starting Weight ⚖️2.05🟢
+2 hours: 2.22
+4 hours: 2.26
+6 hours: 2.27
+1 DAY🕰️ 2.30 🔴
+***DRYING 📜 🗜️ 
+-blotting + parchment, big clamps 
+6 hours: 2.20
+20 hours: 2.11
+26 hours: 2.10
+48 hours: 2.10
+72 hours: 2.08
+4 days: 2.06 🏁
+
+Krabby    HYDROPUMP 10 sprays each side 
+Starting Weight ⚖️1.87 🟢
+2 hours: 2.03
+4 hours: 2.12
+6 hours: 2.18
+1 DAY 🕰️ 2.21  🔴 
+***DRYING 📜 🗜️ 
+-parchment only and small clips 
+6 hours: 2.14
+20 hours: 2.05
+26 hours: 2.02
+48 hours: 1.98
+72 hours: 1.94
+4 days: 1.93
+AIR DRY (day 5): 1.86 (slight n shape) 🏁
+
+{Reactions}
+❤️ (4)
+
+[29/10/2025 01:51] quan5626
+W alex
+
+{Reactions}
+cyanheart (2)
+
+[29/10/2025 01:55] jonjon3677
+Is starting weight after the card was introduced to humidity or just straight up before a treatment
+
+
+[29/10/2025 01:57] alex_bear_
+Starting weight was card untreated and had sat out for 1 day in open air
+
+
+[29/10/2025 01:58] jonjon3677
+Perfect, thank you @alex_bear
+
+{Reactions}
+cyanheart
+
+[29/10/2025 04:55] badcardbaddie
+This was great Alex, observations like this will help many infer how long is enough for drying. I may have missed this but what was the relative humidity and temperature in the area these cards were drying? I had noticed that during the summer (to no one’s surprise) my cards were drying far quicker compared to now.
+
+{Reactions}
+cyanheart
+
+[29/10/2025 07:08] plainredpanda
+This is awesome! I always like to do 2-3 day dry cycles if I'm finishing without any extra steps so it's nice to be validated by a legend 😏
+
+{Reactions}
+cyanheart
+
+[29/10/2025 15:44] alex_bear_
+Ohh yeah I missed that! the humidity in my house is around 55. Temp 65-70 f
+
+{Reactions}
+❤️ (2)
+
+[29/10/2025 18:58] Deleted User
+Ohh that's so cool!
+
+
+[29/10/2025 18:58] Deleted User
+Is there supposed to be a difference between the cards, like which generation they come from?
+
+
+[29/10/2025 18:59] Deleted User
+Or have you done 2 for humidor and 2 for hydro just to see the most effective way of drying?
+
+
+[29/10/2025 20:20] alex_bear_
+Thanks! 🙂 they are holos from sword and shield. Krabby was a reverse 
+The base weights def change depending on era/type of holo. I’m working on this holo vaporeon jungle and its base weight is 2.29 g
+
+
+[07/11/2025 17:07] erik00356we
+Hey Alex do you happen to know or have a idea of after hydro pump or humidor what is a desired weight to throw some heat on a card?
+
+
+[07/11/2025 17:08] erik00356we
+Or if it’s still just feel it out after uve done a bunch to know
+
+
+[07/11/2025 17:11] erik00356we
+I guess it would depend also on the type of area you’re trying to put heat on
+
+
+[07/11/2025 21:05] alex_bear_
+Heyy! I don’t have an exact number. It probably depends on what type of heat work you would be doing and also type of card
+
+
+[09/11/2025 22:45] erik00356we
+Sorry for late reply. I thought so, figured I’d ask! 🤓
+
+
+[10/11/2025 05:17] soveer
+Hey, Alex! Would a bubble beam have similar dry times to the humidor times? Maybe an additional day? Also, does air dry mean the card is laying in the open just as is?
+
+
+[10/11/2025 17:37] alex_bear_
+Hmmm good question! I’ll run a test for bubble beam later this week and see how much weight it adds. I would guess it would take 1-2 days max to dry 
+And yeah air dry was out in open (only recommend this at end stage)
+
+
+[18/11/2025 16:42] pocket.monsta
+I wanted to look at your data as percentages. After I was done I'd figure I'd share lol
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1432894233433608202/1440366447925923981/image.png?ex=6b0701c9&is=6b05b049&hm=1f2b9e7fd55e8587d081ba1ae9b439d996fb16a2632cfe141187626e5824776b&
+
+{Reactions}
+❤️
+
+[18/11/2025 16:42] pocket.monsta
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1432894233433608202/1440366538166239444/image.png?ex=6b0701df&is=6b05b05f&hm=19f3be2e873e7dfff898bf5f07ba6cccf71777aa17090d7874cb517d8ed293a8&
+
+
+[18/11/2025 16:42] pocket.monsta
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1432894233433608202/1440366648585355294/image.png?ex=6b0701f9&is=6b05b079&hm=eede36cb96f50a700c048474c0e04c47a34ac1089eb3f7c2fb7a7f5bf3fa0675&
+
+
+[18/11/2025 16:43] pocket.monsta
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1432894233433608202/1440366739442630666/image.png?ex=6b07020f&is=6b05b08f&hm=c01141fa89a3c3f104919980ca7dead6043fc9bf11ee2f6e0bfda4792e4c4d14&
+
+
+[18/11/2025 19:17] alex_bear_
+I love you lolol this is sick
+
+{Reactions}
+❤️ (2)
+
+[11/12/2025 03:37] burned_tower_resto
+I have 1 base Blastoise and 3 mid era non textured cards that I’m trying to correct N shapes on. The n shapes on the Mids are bad but enough to bug me and the base is pretty bad.  The base Blastoise (the worst one) that I’m fixing from another “restorer” my guess is he hydro pumped it not knowing they don’t dry straight after hydro pumps. The others are slightly N shaped from heavy damaged that was corrected and I just need them to dry flatter.  
+
+I’m trying the parchment + acrylic flattening now.  In the past after humidity treatments I would just dry in acrylics. Anything additional I could be doing?
+
+
+[11/12/2025 19:11] alex_bear_
+the hydro pump can really mess it up and make the n shape permanent in some cases if the middle has partially dissolved 
+Do you have pics of the blastoise?
+
+
+[11/12/2025 19:16] burned_tower_resto
+What it looked like before I started to try and correct it
+
+
+[11/12/2025 19:16] burned_tower_resto
+So far just using the humidor and flat pressing it’s gotten a little better but not much
+
+
+[11/12/2025 19:16] burned_tower_resto
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1432894233433608202/1448740273097019616/IMG_6958.jpg?ex=6b067d45&is=6b052bc5&hm=b1fc1e00317510d88487385eedf16b9fdf12b95477a06fdb3e6291dcc54588fb&
+https://cdn.discordapp.com/attachments/1432894233433608202/1448740273810182216/IMG_6957.jpg?ex=6b067d45&is=6b052bc5&hm=fa4cd5ed32f4e571b7116dc091e25c53a8b048d0554537b76edf573b7ffa5d44&
+
+
+[11/12/2025 19:46] alex_bear_
+Wow that bottom right corner is all messed up. I’ve been working on a solution to fix n shapes, should be able to help soon
+
+
+[12/12/2025 00:20] burned_tower_resto
+Yeah same, I’ve been following along with your methods and I appreciate what you do for the community!
+
+{Reactions}
+cyanheart
+
+[13/12/2025 20:46] flow3041
+when air drying are you just leaving the card on the desk no sleeve nada?
+
+
+[14/12/2025 00:55] alex_bear_
+For this experiment, yup!
+
+
+[10/06/2026 08:06] .poul
+This is really a great read for someone who is new to the hobby, like myself 🎯 I also read pocket monstas croc skin lab research, where he found that sensitive cards develop croc skin after 1.5 % ish added water weight. Did either of the cards included in the experiment develop croc skin? @alex_bear  The water weight increase is massive for hydro but also quite substantial for 24 h humidor
+
+
+[04/07/2026 02:54] mcyolkfetish
+Very late to this party but I wanted to say as an r&d scientist measuring humidity over time for a given card from different eras was the first thing I thought to document for myself and was overjoyed to find someone already did the work - super important foundational stuff for fundamental understanding bravo
+
+{Reactions}
+❤️
+
+[30/07/2026 07:00] decaf__coffee
+Do you know the approximate PSI/strength of the "small clips" vs "big clamps"?
+
+
+[30/07/2026 16:50] alex_bear_
+3.5 lbs of force for small. 150 lbs for large clamps (if you squeeze all the way down)
+
+{Reactions}
+👍
+
+[30/07/2026 17:39] decaf__coffee
+That's interesting because I have observed that smaller clamps (3-10lb range) generally provide flatter cards. This is for WoTC era and humidified via humidor or hydro pump.
+
+
+[30/07/2026 17:56] alex_bear_
+Yeah it was just for testing. Smaller clamps give the card some room to breathe which helps with flatness in the end
+
+{Reactions}
+👍 (2)
+
+[05/08/2026 01:23] maddumpling.
+how did you fix the n shapes if you dont mind me asking
+
+
+[19/08/2026 04:02] evan_pwns_you
+@Pocket.Monsta @alex_bear do either have recommendations for a scale for measuring card weight?
+
+
+[19/08/2026 04:03] pocket.monsta
+https://a.co/d/04I2JEYt
+
+{Embed}
+https://a.co/d/04I2JEYt
+MAXUS Digital Milligram Scale - Precise Powder Measurements
+This high-precision digital milligram scale set comes with handy calibration weight and other reloading accessories. The backlit LCD makes the numbers more viewable and easy to read. 
+
+ The scale is compact and easy to use, easy to carry and easy to clean. The buttons give you full control su...
+https://images-ext-1.discordapp.net/external/YRch_WGX683q19WHT_PgGt9u3bibVzyrQq6i-PhLTP8/https/m.media-amazon.com/images/I/61iojhkF6dL.jpg_BO30%2C255%2C255%2C255_UF900%2C900_SR1910%2C1000%2C0%2CR_PIlimited-time-deal-en%2CTopLeft%2C60%2C374_ZJPHNwYW4gZm9yZWdyb3VuZD0iIzBGMTExMSIgZm9udD0iQW1hem9uRW1iZXIgNjYiPjQuNTwvc3Bhbj4%3D%2C60%2C515%2C420%2C420%2C0%2C0_PIRIOFOURANDHALF-medium-V2%2CTopLeft%2C190%2C523_ZJPHNwYW4gZm9yZWdyb3VuZD0iIzU2NTk1OSIgZm9udD0iQW1hem9uRW1iZXIgNjYiPig0LDc3MCk8L3NwYW4%2B%2C650%2C515%2C420%2C420%2C0%2C0_QL100_.jpg
+
+
+[19/08/2026 04:03] pocket.monsta
+This has .001g resolution
+
+
+[19/08/2026 04:06] evan_pwns_you
+Thanks 🙏 my cards are coming out with n shape (I assume that means convex curve from the front, like pictured). Since I’m drying for only 24h in 65% humidity, this data really seems to explain why!
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1432894233433608202/1539455490759594075/IMG_5951.jpg?ex=6b06eb66&is=6b0599e6&hm=92c5f120efcc3a49ca99714b9f235289fd6f3d7b3d190a631f040767a2e70bcb&
+
+
+[19/08/2026 04:20] pocket.monsta
+Yes 24 hrs isnt much time to dry. Its hard to prescribe a correct time. The best thing to do is to weigh your cards before applying any moisture so you know what weight you need to get to for 0% moisture
+
+{Reactions}
+🤘 🐐
+
+[19/08/2026 04:23] evan_pwns_you
+Ordering scale now
+
+
+[20/08/2026 02:34] alex_bear_
+Yup. It always needs more than you think. Are you doing humidor or hydro pump?
+
+
+[20/08/2026 04:32] evan_pwns_you
+I’m hydro pumping
+
+
+[24/08/2026 22:44] papasolsol
+Hello all. First time caller here, great info. Good to know that weighing your cards is useful and much more dry time is normal. I thought 12hrs was suffice but I’m seeing I’m terribly wrong. Working on a few projects and there’s been useful info here. Thank you !
+
+
+[24/08/2026 22:46] papasolsol
+Working on trying to get these nasty dents out. I’ve done 6hrs hydro pumping and now I’m pressing at 165 degrees for about 45min between aluminum plates, Eva foam pads, unbleached parchment and then the card. After the 45min, I’m leaving it pressed with the press off to cool down and I’m going to leave it in the press for about 16hrs. Thoughts??
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1432894233433608202/1541549345281679360/IMG_6800.jpg?ex=6b06a074&is=6b054ef4&hm=8f0ea3241f620af0423915900427bdf63cb44aa8a2b610e2ea7ac58e0814c9d1&
+
+
+==============================================================
+Exported 51 message(s)
+==============================================================

@@ -1,0 +1,301 @@
+==============================================================
+Guild: Card Care Academy
+Channel: Pokémon Card Restoration 🔨 / the-lab🧪 / Humidor Bumper
+==============================================================
+
+[23/10/2025 20:57] pocket.monsta
+I wanted to create a way to keep cards from curling in the humidor which I see as one of the main drawbacks of using the humidor to reach high moisture levels in cards. I was also hoping for no crocodile 🐊 skin but that didn’t pan out. The visuals attached are 22 hrs apart at 80% humidity to quickly see the results. I would say it works! See google doc link below to get the step by step on the test procedure. It reads from bottom to top.
+Update 10/27 I found a much easier design to make which still prevents curling. Basically just take a top loader and remove the bottom edge. Tested for 5 hrs on modern cards and saw no curling. Check new tab on google doc for visuals
+
+https://docs.google.com/document/d/1yNzmF7sEO2Si1p_8W1ocQW5lEFtgfJHxJk7Op-b3Gkc/edit?usp=drivesdk
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1430993635956232285/1430993636639768656/IMG_2989.jpg?ex=6b0686ed&is=6b05356d&hm=8838aed4cd58d135fd38a37566d4fe32a866751c7aabb78094b1b9c5c7d99369&
+https://cdn.discordapp.com/attachments/1430993635956232285/1430993637646270654/IMG_3027.jpg?ex=6b0686ed&is=6b05356d&hm=e5bb9660de8c5b0636e8d64610149a8b33818f69e4d4d98b9c1deab7030e4526&
+https://cdn.discordapp.com/attachments/1430993635956232285/1430993638263099543/IMG_2987.jpg?ex=6b0686ed&is=6b05356d&hm=b35161ee7d8099e6e1d13fe7110db009c06afb91c7cba284cba188a46d37d284&
+https://cdn.discordapp.com/attachments/1430993635956232285/1430993638757892176/IMG_3033.jpg?ex=6b0686ee&is=6b05356e&hm=fbe0ec60838772cc319b032745ebf80625d0bbda09331d1d66846463ea2bde8c&
+
+{Embed}
+https://docs.google.com/document/d/1yNzmF7sEO2Si1p_8W1ocQW5lEFtgfJHxJk7Op-b3Gkc/edit?usp=drivesdk
+Humidor Bumper
+C- control B- bumper A- untreated Comparing front textures:  Comparing workability:  Comparing textures:   Done  saturated  Weight at 155p 10/23 Bumper:   Control:  Humidity at 80 at 150p 10/23 Curl:   Getting close to point of saturation, only .008 increase in weight after 3 more hrs in ...
+https://images-ext-1.discordapp.net/external/9VVLdpPgp_n3MpaXU7MEMUUMUpiYB5h41hQ4CUe7hCI/https/lh7-us.googleusercontent.com/docs/AHkbwyIwUEzwN6R12Pk7N_iQtUWlLGhzTbV-ejb-_YUpZInqsvs5HBjnNYgHx0NnEoLO5cUKBwkrYg-PsN4L90nviU51h4pmY1edjLg6EhE28JrocQYFD1DF%3Dw1200-h630-p
+
+{Reactions}
+🔥 (2) cyanheart 73700ditto
+
+[23/10/2025 21:47] pocket.monsta
+Some additional nerdy stuff from the data, please note this is an english modern reverse holo. Other eras or types of cards may behave differently. Cards seems to be sponges in the first 5 hours and then slow down. Hours 5-15 seem linear in absorption. 15+ you start to hit a wall where there is very little moisture gained. It seems around 7% moisture is the max water this type of card can hold. The bumper line (yellow/grey) is lower than the control line but control seems to be a bigger card because it started at a higher weight. The lines are almost identical in shape. I would say there was no major change in the ability for a card to absorb humidity with or without the bumper on.
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1430993635956232285/1431006018552205332/bumperdata.PNG?ex=6b069275&is=6b0540f5&hm=2e43daedf65295664473bd61731ae5918816976652e3e43526e83943be4db2c7&
+https://cdn.discordapp.com/attachments/1430993635956232285/1431006018984476792/graphsbumper.PNG?ex=6b069275&is=6b0540f5&hm=760fbad25c0ce82cfe56b0ac8503a18bc9f8b475006d306eda7556a7699d48df&
+
+
+[23/10/2025 23:24] pocket.monsta
+A-Untreated card
+B-Bumper card
+C-Control card (the 🌮)
+Comparing textures
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1430993635956232285/1431030454869426337/IMG_3038.jpg?ex=6b06a937&is=6b0557b7&hm=170ac9f6cbd67f22fed8855435be7ba3862d2fd669e2d6fae9034248df131f23&
+https://cdn.discordapp.com/attachments/1430993635956232285/1431030455376810208/IMG_3041.jpg?ex=6b06a937&is=6b0557b7&hm=2d155ffbfa74921b3246a9aee05d62d2d1d2122453db43831a6073a5e0c5d8f5&
+
+
+[23/10/2025 23:25] pocket.monsta
+A-Untreated card
+B-Bumper card
+C-Control card (the 🌮)
+Comparing workability. Pushed the hardest on the middle line and then varying pressures on the other lines.
+No major difference between control vs bumper
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1430993635956232285/1431030679671541891/IMG_3039.jpg?ex=6b06a96d&is=6b0557ed&hm=13d9cb23fd7b367d69184a6e5a29a1054c068d6dc0701095d966ee5d1b603f17&
+https://cdn.discordapp.com/attachments/1430993635956232285/1431030680023859283/IMG_3040.jpg?ex=6b06a96d&is=6b0557ed&hm=56641d3e11032c0bee236eb48ce90d94e5dd186608e925c9d93276a10638af7d&
+
+
+[24/10/2025 01:00] alex_bear_
+Very nice work. Loved how detailed everything was with the data. So is the bumper just a top loader that’s been cut out?
+
+
+[24/10/2025 01:07] pocket.monsta
+Yeah its basically two top loaders cut to fit one card
+
+
+[24/10/2025 01:10] alex_bear_
+Cool. So you found that with the humidor the saturation point was about .1g? 
+It’s funny timing bc I’ve been doing humidity tests + drying to track weight. Also got .10g for max weight via humidor 
+The hydro pump tho.. that thing added almost .3 😳
+
+
+[24/10/2025 01:11] alex_bear_
+*talking about max added weight of water
+
+
+[24/10/2025 01:16] pocket.monsta
+I would think the saturation point depends on the card era, weight, finish etc. The control card look like it was going to top out somewhere between 0.13-0.14 g of water. What cards did you see 0.3 with using hydros?
+
+
+[24/10/2025 01:19] benji__5626984
+This is some next level stuff but I’m taking notes 🫡
+
+{Reactions}
+🤝
+
+[24/10/2025 01:20] alex_bear_
+Yeahhh agreed era will matter a little but I think key difference is the hydro makes the core of the card wet (?) it’s a like 2-3x more humidity than humidor 
+I did a sneasal holo promo + a krabby reverse (newer cards)
+
+
+[24/10/2025 01:22] alex_bear_
+I’m going to put everything together once I have final drying results but here are hydro #s
+
+Sneasal  HYDROPUMP 6 sprays each side 
+⚖️2.08>2.05🟢
+2 hours: 2.22
+4 hours: 2.26
+6 hours: 2.27
+1 DAY🕰️ 2.30 🔴
+
+Krabby HYDROPUMP 10 sprays each side 
+⚖️1.9>1.87 🟢
+2 hours: 2.03
+4 hours: 2.12
+6 hours: 2.18
+1 DAY 🕰️ 2.21  🔴
+
+{Reactions}
+🤝 (2)
+
+[24/10/2025 01:24] pocket.monsta
+Thanks for bringing this up. I was assuming regardless of method the card could only hold a maximum amount of water. I have 3 more politoeds ready to sacrifice themselves for the sake of science lol. Tomorrow I'll hydro some politoeds 🧐
+
+
+[24/10/2025 01:24] pocket.monsta
+It would be good to know the maximum amount of water content you can achieve with hydro versus humidor
+
+
+[24/10/2025 01:27] alex_bear_
+Hell yeah! The more data the better 
+I think it would great to get a PSA out there about dangers of hydro. A lot of students seem to have issues with drying cards
+Spoiler.- day 4 on that crabby and it’s still not back to its og weight lol it takes SO long to dry properly when that much moisture is added
+
+
+[24/10/2025 01:34] pocket.monsta
+I've noticed that as well. Card spray isn't 100% distilled water so I'm guessing it carries minerals that get stuck within the card and never get out when you do hydros. Come to think of it maybe thats the reason your seeing hydros achieve higher weights. Its water plus random particles adding weight to the card. New experiment for tomorrow! Hydro with card spray and hydro with distilled water on two politoeds
+
+
+[24/10/2025 01:40] alex_bear_
+Oooooh that’s smart. So card spray is rumored to be iso and witch hazel. Would there be any minerals in that? Alcohol actually dries the card out but idk what it leaves behind
+
+
+[24/10/2025 01:48] pocket.monsta
+Definetly in the witch hazel but at then end of the day i think even the distilled water would also grab particles off the mats or anything else it comes into contact with in a hydro and then add them to the card. The fact that the delivery of the moisture in the humidor is water vapor which can't carry any particles probably makes it the purest way to add moisture to a card without adding anything else
+
+
+[24/10/2025 01:57] alex_bear_
+But I guess we would also have to account for the parchment paper that’s between the card and the foam right? That might stop some of the minerals from going in
+
+
+[24/10/2025 02:26] pocket.monsta
+Im thinking there will still be particles the water can pick up from the parchment itself. I think the key is as a liquid water can carry stuff as a gas it cant. If you go into the card a liquid and leave as a gas you left something behind because you cant carry it out as gas. If you go in as a gas and leave as a gas you likely didnt leave anything behind inside the card
+
+{Reactions}
+cyanheart
+
+[24/10/2025 23:01] jonjon3677
+@Pocket.Monsta so what I’m hearing is stop doing a hydro and purely the humidor for cards?
+
+
+[24/10/2025 23:14] pocket.monsta
+Oh no I’m not suggesting that. The “stuff” left behind we are talking about in my experience is like .05-.07g of weight that never comes off the card no matter how long you dry. It doesn’t visually affect the card at all. It’s just Alex brought it up and I had noticed it as well. We were just nerding out, hydros are fine but you certainly have to expect to repair crocodile skin afterwards
+
+
+[24/10/2025 23:22] jonjon3677
+And to repair the crocodile skin woould be used in the heat press or reverse hydro?
+
+
+[25/10/2025 01:43] pocket.monsta
+I wouldn't recommend a heat press to remove crocodile skin. You need to hydrate the card basically to the point that caused it to get the crocodile skin and then let it dry under pressure with the correct barrier applying pressure to match the original texture of the card. Go to this message below to see a video I made of 4 different textures from different cards from different eras.
+
+
+[25/10/2025 01:43] pocket.monsta
+https://discord.com/channels/1356381093187817502/1425830687579312138/1430722569102819328
+
+
+[25/10/2025 02:25] jonjon3677
+Where it says penny sleeve… are you place the card physically in the penny sleeve then clamping ?
+
+
+[25/10/2025 05:47] pocket.monsta
+Yes but its actually a photo sleeve. Way bigger than a penny sleeve and it has the corners cut to let mositure out
+
+
+[25/10/2025 05:49] pocket.monsta
+Looks like this but you can use the clamping method that best suits your needs. Make sure to use a blacklight to look for any hairs or debris before applying full pressure
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1430993635956232285/1431489926066606273/IMG_3050.jpg?ex=6b0703a2&is=6b05b222&hm=658bc770a8fe8eb9aa6d708f5e3ac097074d3e9d10269e7156631046f019c0df&
+
+
+[25/10/2025 06:13] jonjon3677
+Photo sleeves… specific ones you like ?
+
+
+[27/10/2025 01:09] jonjon3677
+@Pocket.Monsta
+
+
+[27/10/2025 01:26] pocket.monsta
+https://a.co/d/aNhTJbk
+
+{Embed}
+https://a.co/d/aNhTJbk
+Vovoo Recipe Card Count,Recipe Card
+Great for keeping your recipe cards organized and clean
+https://images-ext-1.discordapp.net/external/Gv3cABVTV5scuSxA8psUNFl7epscTyNoOqAR9p8csRA/https/m.media-amazon.com/images/I/61iVfDuL8rL.jpg_BO30%2C255%2C255%2C255_UF900%2C850_SR1910%2C1000%2C0%2CC_QL100_.jpg
+
+
+[27/10/2025 01:27] pocket.monsta
+I used these, recipe card covers lol
+
+
+[27/10/2025 01:38] jonjon3677
+Perfect thank you
+
+
+[28/10/2025 05:25] pocket.monsta
+New bumper design. Just cut bottom edge off top loader. This seems to slow down rate of moisture absorption due to less surface area of the card being exposed. In theory the bumper can be cut in different ways to focus moisture on exposed areas. Use paper cutter to make a clean continuous cut. There is a risk of creating a jagged cut that can potentially scratch the card. I tested insertion and removal on bumper with practice card before using on repair card.
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1430993635956232285/1432586045387706430/IMG_3147.jpg?ex=6b070bf9&is=6b05ba79&hm=cc4255c5b06db1afe3bdace6a7ef16875a4bea4042f33ac4d65051879b053283&
+
+
+[28/10/2025 05:32] pocket.monsta
+After 5 hrs at 85% humidty. No curling
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1430993635956232285/1432587725432950785/IMG_3151.jpg?ex=6b070d89&is=6b05bc09&hm=f913e17a594f9efb7dd293bee5d36900e4c96bdf14ae8136889c68efb5a9f5ed&
+
+
+[03/11/2025 18:01] thefeinlife
+I'm newer in the community and haven't tested the humidor yet but I wonder if you can create a 3d print thats almost like window bars on the top and a toploader on the bottom. Or a cross hatch
+
+
+[05/11/2025 13:15] bjolfurr
+You can cut 2-4 holea top and bottom to speed up the moisture intake and maintain the card’s integrity
+
+
+[05/11/2025 15:13] pocket.monsta
+I've just been testing different cuts on the top loader but your idea gives me an idea lol
+
+
+[05/11/2025 15:14] pocket.monsta
+Maybe if we want to target specific area with humidity first like a dent or bad edge i could cut a hole in a top loader just on the area that needs the humidity
+
+
+[05/11/2025 16:21] bjolfurr
+You read my mind 🍻
+
+
+[18/03/2026 01:02] anonman.
+lets say you have a now dried modern card that has crocodile skin on the back, have you tried getting the card hydrated then heat pressing it with a acetate sheet on the back to fix it?
+
+
+[18/03/2026 01:06] pocket.monsta
+Never tried but if you want to get rid of crocodile skin you dont really need heat. Heat just adds an extra variable that can damage your card. Take a look at this other experiment I ran
+
+https://discord.com/channels/1356381093187817502/1425830687579312138
+
+{Reactions}
+❤️
+
+[18/03/2026 01:19] anonman.
+appreciate the response and going through it now!
+
+
+[13/05/2026 21:49] steelsatan
+You could probably design essentially a two piece box that would take a card without slide it in, and then leave enough holes in the top and bottom to let the moisture in.  I haven't played with this yet, but logically it seems like a safer way to keep the card from curling.
+
+
+[17/05/2026 06:32] rubizoid
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1430993635956232285/1505427649789431879/IMG_4585.mov?ex=6b070d81&is=6b05bc01&hm=359c137ba154a662ae0b7a43b367914fab27d3606d532ede7e668450d89c212c&
+
+{Reactions}
+🔥
+
+[18/05/2026 17:34] steelsatan
+That’s what I was thinking. Though you could make those cross pieces a bit more narrow. Nice job. You have the files?
+
+
+[18/05/2026 23:22] rubizoid
+https://makerworld.com/models/2658973?appSharePlatform=copy
+
+
+[18/05/2026 23:23] rubizoid
+https://makerworld.com/models/2659282?appSharePlatform=copy
+
+
+[18/05/2026 23:23] rubizoid
+One that uses magnets, the other uses pegs
+
+
+[18/05/2026 23:23] rubizoid
+@FulcrumCards
+
+
+[19/05/2026 00:41] steelsatan
+Thanks
+
+
+[28/05/2026 10:46] crocokicker
+Amazed with your work, during holidays ill make some research about vintage watering and texture
+
+
+==============================================================
+Exported 52 message(s)
+==============================================================

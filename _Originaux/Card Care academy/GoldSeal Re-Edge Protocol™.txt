@@ -1,0 +1,125 @@
+==============================================================
+Guild: Card Care Academy
+Channel: Pokémon Card Restoration 🔨 / the-lab🧪 / GoldSeal Re-Edge Protocol™
+==============================================================
+
+[23/12/2025 09:49] pippo5468
+HPMC Foil Coating Re-Adhesion Method
+
+This protocol is for small foil coating lifts (1–4 mm) near the border, especially when most has reattached but a final section keeps lifting. It is conservation-style: minimal adhesive, controlled tension, reversible materials.
+
+Why HPMC here: HPMC forms a flexible, clear, water-reversible film and behaves well on smooth/low-porosity foil coating.
+MC (BlackHorse) is preferred for paper/core/crease stabilization where fiber support matters.
+
+Rule: Foil coating → HPMC | Paper/core/creases → MC
+
+Mix: HPMC 0.2–0.4% in distilled water. Texture: “water with a silky slip” (never gluey).
+
+Materials: HPMC solution, micro-tip/000 brush, protective barrier layer, soft pad, flat weight/press, rice paper strip.
+
+Steps
+
+1) Tension reset (10–15 min)
+Micro-humidify only the lifted edge. Add a protective barrier layer and very light weight. Goal: reduce elastic “spring-back”.
+
+2) Micro re-adhesion
+Apply a tiny amount of HPMC and let it enter by capillary action. Do not flood or brush-paint.
+
+3) Temporary bridge
+Place a thin rice paper strip on top of the edge to hold it seated during drying (remove later).
+
+4) Controlled press (30–60 min)
+Barrier + soft pad + light, even pressure. Optional gentle warmth 30–35°C max (only if controlled).
+
+5) Check
+After full drying, remove rice paper and inspect under angled light. Success = no haze, minimal edge line, no re-lift after 24–48h.
+
+Barrier note: The barrier is only protective (prevents sticking, distributes pressure). Mylar is preferred because it’s non-absorbent, non-stick, and won’t imprint texture, but it’s not mandatory—any smooth, non-adhesive shielding material can work if managed correctly.
+
+Goal: stable, clean re-seating, not “stronger than factory”.
+
+{Reactions}
+❤️
+
+[23/12/2025 09:50] pippo5468
+i’ll follow up this week or the next ones with videos and pictures of the process, and result. I’m out of town for a while,
+
+
+[23/12/2025 09:51] pippo5468
+this is what i mean with small detatching
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1452946082937049108/1452946744164749312/0703C945-575F-4411-BA2E-E72264A74FE5.mov?ex=6b06a19a&is=6b05501a&hm=f2391d87ba88e443e2113e615d730fe2166f984f015228efe9299333278ac032&
+
+
+[29/12/2025 16:12] pippo5468
+HPMC arrived today i’ll follow you up with some pictures these days
+
+
+[29/12/2025 16:19] thisisshane
+interested to see the process!
+
+
+[04/01/2026 18:30] pippo5468
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1452946082937049108/1457425875686658099/IMG_1770.png?ex=6b06725e&is=6b0520de&hm=63ee8e854c7d85148beb1c05e86fd8d9e3ec2d15f035469c069a9c61dcf68b23&
+
+
+[04/01/2026 18:30] pippo5468
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1452946082937049108/1457425985971552277/IMG_1771.png?ex=6b067278&is=6b0520f8&hm=bfd7065c7681d7aa4c4ef88558abb59eea05962b4b16902dd94d703868bc6c46&
+
+
+[23/01/2026 12:27] pippo5468
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1452946082937049108/1464220010208694400/IMG_1809.mov?ex=6b06c626&is=6b0574a6&hm=7f94b0c34e09c348b874ab2830aead7fbfb20a368a2ff21a058ae76310259de4&
+https://cdn.discordapp.com/attachments/1452946082937049108/1464220011018326210/IMG_1812.png?ex=6b06c626&is=6b0574a6&hm=ffb25891d7de1b6e3b5468148a9fc21f23818c1a2e7cadb2d879310b4ae62a36&
+
+
+[23/01/2026 12:31] pippo5468
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1452946082937049108/1464221020771713044/video-output-2D005402-FD80-43F7-A4BD-83E4E8AC51F4-1.mov?ex=6b06c717&is=6b057597&hm=0bcf7c37fa56dd1eb77e363d47b484d575c3dbfd991464cb2696ca745ea533c4&
+
+
+[23/01/2026 12:31] pippo5468
+and this is the work finished after two week resting
+
+
+[23/01/2026 12:32] pippo5468
+the client should send it to grade, so we will see how grading will take this kind of work
+
+
+[06/02/2026 02:33] scootslays
+How’s this with grading?
+
+
+[06/02/2026 14:04] pippo5468
+could cause some issues. 
+Even tho it’s not traceable with uv lights, being that mc and hpmc dont have fluorescence
+
+
+[06/02/2026 14:05] pippo5468
+it can be found only by the rigidity of the edge. It gets a little softer, but slightly noticeable
+
+
+[07/02/2026 08:01] scootslays
+tuff, having lots of cards with this issue come in so ill def be testing
+
+
+[07/02/2026 23:34] pippo5468
+good! lmk if u have any issues
+
+{Reactions}
+❤️
+
+==============================================================
+Exported 16 message(s)
+==============================================================
